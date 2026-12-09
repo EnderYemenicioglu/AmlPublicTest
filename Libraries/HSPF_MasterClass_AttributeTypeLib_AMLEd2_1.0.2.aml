@@ -6,6 +6,10 @@
     <Description>VersionRef</Description>
     <Version>OldVersion</Version>
   </ExternalReference>
+  <ExternalReference Path="https://github.com/EnderYemenicioglu/AmlPublicTest/blob/main/Libraries/HSPF_MasterClass_AttributeTypeLib_AMLEd3_2.0.0.aml" Alias="HSPFMasterClassAttributeTypeLibAMLEd32_0_0">
+    <Description>VersionRef</Description>
+    <Version>NewVersion</Version>
+  </ExternalReference>
   <AttributeTypeLib Name="HSPF_MasterClass_AttributeTypeLib" ID="d3aa17de-6323-4341-97b7-cd492dc453a8">
     <Description>Eine experimentelle Attributtyplibrary</Description>
     <Version>1.0.2</Version>
