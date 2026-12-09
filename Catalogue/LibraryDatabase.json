@@ -103,9 +103,33 @@
                     "https://github.com/EnderYemenicioglu/AmlPublicTest/blob/main/Libraries/HSPF_MasterClass_AttributeTypeLib_AMLEd2_1.0.2.aml"
                   ],
                   "Signature": "MEUCIQC9qZBoFQyi8yciRxa1NoM9Jb\u002BRePtCvxVU0CdP4X9wpQIgdjStnGf\u002BAzpp6Se66cuo5PmF0Zevtr9o\u002BNL14XoDl\u002BQ=",
-                  "Revision": null
+                  "Revision": {
+                    "DownloadLink": null,
+                    "DownloadLinks": [
+                      "https://github.com/EnderYemenicioglu/AmlPublicTest/blob/main/Libraries/HSPF_MasterClass_AttributeTypeLib_AMLEd2_1.0.2.aml"
+                    ],
+                    "Signature": "MEUCIELJ32k6s2dd10Dxwk6rRP6wqiQ\u002BDF\u002BrSiImScqb3r9aAiEA/wWHmHKTHkODv6RYBU6B/R5d30Yv4BSML7\u002Bqh00g4XI=",
+                    "Revision": null
+                  }
                 }
               }
+            },
+            {
+              "Version": "2.0.0",
+              "CAEXVersion": "3.0",
+              "AMLEdition": "AMLEd3",
+              "IsArchived": false,
+              "Description": "Eine experimentelle Attributtyplibrary",
+              "DownloadLink": null,
+              "DownloadLinks": [
+                "https://github.com/EnderYemenicioglu/AmlPublicTest/blob/main/Libraries/HSPF_MasterClass_AttributeTypeLib_AMLEd3_2.0.0.aml"
+              ],
+              "Sources": null,
+              "Signature": "MEUCIQCO\u002BepZxuliGTTX\u002BQW55ZwBGSbDDqS8KmJqU5qzv38howIgbKXRkMOAu6FP5Y42RWWJsmzsq3xUdsCShfcUTDD202M=",
+              "PublicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOkM3k5UiPkUbT2XKe260wR8zNfyliZKqEzpgn1FDDf41u6L708O4qLKYdEDSVTmrrbHBRDj3C4cU5QBSSAstGg==",
+              "HasNewVersion": false,
+              "HasOldVersion": true,
+              "Revision": null
             }
           ]
         },
