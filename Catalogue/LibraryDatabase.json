@@ -106,23 +106,6 @@
                   "Revision": null
                 }
               }
-            },
-            {
-              "Version": "2.0.0",
-              "CAEXVersion": "3.0",
-              "AMLEdition": "AMLEd3",
-              "IsArchived": false,
-              "Description": "Eine experimentelle Attributtyplibrary",
-              "DownloadLink": null,
-              "DownloadLinks": [
-                "https://github.com/EnderYemenicioglu/AmlPublicTest/blob/main/Libraries/HSPF_MasterClass_AttributeTypeLib_AMLEd3_2.0.0.aml"
-              ],
-              "Sources": null,
-              "Signature": "MEYCIQDp9r9rYz7\u002BAIA7hPeht6bypdM6JQQ/owdGa2npvmIMsgIhANdLHMLnxMfjbD1\u002BlDyE3\u002BNrnPl\u002BqaGW3NwefgeF5wLc",
-              "PublicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOkM3k5UiPkUbT2XKe260wR8zNfyliZKqEzpgn1FDDf41u6L708O4qLKYdEDSVTmrrbHBRDj3C4cU5QBSSAstGg==",
-              "HasNewVersion": false,
-              "HasOldVersion": true,
-              "Revision": null
             }
           ]
         },
